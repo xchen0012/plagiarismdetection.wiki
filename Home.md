@@ -27,7 +27,7 @@ Put 3 or 4 arguments into program:
 Output percentage of two files plagiarism.
 
 
-##Further improvement
+## Further improvement
 1. We could use multi-thread to reduce the runtime. Idea is: split file into t (number of threads), where each file should contains n-1(n is tuple size) word from before file. Then apply similar algorithm to caculate number of similar tuples, sum them and derived final score.
 
 
